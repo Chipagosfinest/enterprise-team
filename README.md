@@ -1,3 +1,5 @@
+
+
 <p align="center">
   <img src="https://img.shields.io/badge/Claude_Code-Plugin-blueviolet?style=for-the-badge" alt="Claude Code Plugin"/>
   <img src="https://img.shields.io/badge/Agents-75-green?style=for-the-badge" alt="75 Agents"/>
@@ -437,8 +439,8 @@ If `/plugin install enterprise-team@enterprise-plugins` returns nothing, a folde
 # Check for existing installation
 ls -la ~/.claude/plugins/enterprise-team
 
-# If it's a symlink (for local development), remove it first
-rm ~/.claude/plugins/enterprise-team
+# If it's a folder or symlink, remove it first
+rm -rf ~/.claude/plugins/enterprise-team
 
 # Then retry install
 /plugin install enterprise-team@enterprise-plugins
